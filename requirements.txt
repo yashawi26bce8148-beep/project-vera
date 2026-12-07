@@ -1,0 +1,3 @@
+Flask>=3.0
+# Optional offline speech recognition (also needs ffmpeg and a Vosk model):
+# vosk>=0.3.45
